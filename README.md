@@ -1,7 +1,6 @@
 # gemini-vertex-switch
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-gemini-vertex-switch)](https://pypi.org/project/trysac-gemini-vertex-switch/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-gemini-vertex-switch)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u012-gemini-vertex-switch/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u012-gemini-vertex-switch/actions/workflows/ci.yml)
 
 One Gemini generateContent client that targets AI Studio or Vertex AI from config or google-genai environment variables, with validated URL parts and injectable transport.
@@ -12,10 +11,12 @@ Gemini is reachable through AI Studio with an API key and through Vertex AI with
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-gemini-vertex-switch
+pip install "git+https://github.com/Trysac/u012-gemini-vertex-switch"
 # or
-uv add trysac-gemini-vertex-switch
+uv add "git+https://github.com/Trysac/u012-gemini-vertex-switch"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
